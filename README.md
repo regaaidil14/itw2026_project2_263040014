@@ -5,7 +5,7 @@
 - Live  : https://username.github.io/itw2026_project1_[nim]/
 
 ## Deskripsi
-Penjelasan singkat tentang website ini.
+website ini dibuat untuk memenuhi keinginan klien untuk website kedai makanan khas palembang yaitu tekwan & model, yang didalamnya terdapat berbagai menu dan bisa mendapatkan berbagai informasi didalamnya
 
 ## Client brief
 - Nama klien        : Try Mayati
@@ -15,14 +15,13 @@ Penjelasan singkat tentang website ini.
 - Izin publikasi    : nama, foto, dan kontak boleh ditampilkan? (ya/tidak)
 
 ## Desain
-- Palet warna : ...  
-- Font        : ...  
+- Palet warna :  
+- Font        : -hammersmith-one, outfit 
 
 ## Kredit aset
-- Foto hero oleh ... dari Unsplash (link)
+
 
 ## AI Log                        
-(lihat Bagian 5)
+
 
 ## Bonus yang diklaim            
-(lihat Bagian 8)- Dark mode: css/style.css, baris 120–160
