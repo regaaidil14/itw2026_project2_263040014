@@ -2,7 +2,7 @@
 - Nama  : Rega Aidil Akbar
 - NIM   : 263040014
 - Kelas : TIF A
-- Live  : https://username.github.io/itw2026_project1_[nim]/
+- Live  : https://github.com/regaaidil14/itw2026_project2_263040014
 
 ## Deskripsi
 website ini dibuat untuk memenuhi keinginan klien untuk website kedai makanan khas palembang yaitu tekwan & model, yang didalamnya terdapat berbagai menu dan bisa mendapatkan berbagai informasi didalamnya
