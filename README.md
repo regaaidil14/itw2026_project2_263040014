@@ -12,7 +12,7 @@ website ini dibuat untuk memenuhi keinginan klien untuk website kedai makanan kh
 - Jenis usaha       : Kedai Makan
 - Kebutuhan         : Website Informasi
 - Target pengunjung : Warga Sekitar
-- Izin publikasi    : nama, foto, dan kontak boleh ditampilkan? (ya/tidak)
+- Izin publikasi    : Semua boleh dipublikasi
 
 ## Desain
 - Palet warna :  
